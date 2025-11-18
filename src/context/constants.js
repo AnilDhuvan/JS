@@ -1,0 +1,9 @@
+export const currency = '$'
+export const currentYear = new Date().getFullYear()
+export const developedByLink = 'https://www.softcrayons.com/'
+export const developedBy = 'AnilKumar'
+export const contactUs = 'anildhuvan@gmail.com'
+export const buyLink = ''
+export const basePath = ''
+export const DEFAULT_PAGE_TITLE = 'softcrayons'
+export const colorVariants = ['primary', 'secondary', 'success', 'danger', 'warning', 'info', 'dark', 'light']
